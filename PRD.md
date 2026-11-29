@@ -53,7 +53,7 @@ These are product hypotheses, not validated user research. Before expanding scop
 | Scheduled ingestion, last-known-good snapshot and health checks | P0 |
 | Light/dark themes and responsive mobile UI | P0 |
 | Curated cross-series comparisons with frequency alignment | P0 |
-| Broader cross-dataset joins, XLSX export, optional server-saved chats | P1 |
+| Broader cross-dataset joins, optional server-saved chats | P1 |
 | Correlation, regression and forecasting with diagnostics | P1/P2 |
 | Other Malaysian data portals and public API | P2 |
 
@@ -437,6 +437,8 @@ The following decisions were confirmed by the project owner on 29 November 2026 
 | Chat history | Browser local storage; no server-side chat retention |
 | Analytics | Descriptive statistics in MVP; correlation, regression and forecasting in later phases |
 | Hosting | Native Proxmox LXC with systemd initially, Docker Compose later; keep the application lightweight |
+| Export format | CSV only; XLSX export is not planned for this implementation |
+| Docker Compose | Deferred; not tested in this iteration |
 | License | GNU AGPL v3.0 |
 
 **Still to confirm before launch:** specific Ollama Cloud model(s), monthly budget and token caps, Proxmox host resources and public domain.

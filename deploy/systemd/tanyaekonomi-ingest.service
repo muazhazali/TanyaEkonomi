@@ -1,0 +1,32 @@
+[Unit]
+Description=TanyaEkonomi BNM snapshot ingestion
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=tanyaekonomi-ingest
+Group=tanyaekonomi-ingest
+WorkingDirectory=/opt/tanyaekonomi
+EnvironmentFile=/etc/tanyaekonomi/ingest.env
+ExecStart=/usr/bin/node scripts/ingest.mjs --all
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ProtectClock=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+LockPersonality=true
+ReadWritePaths=/var/lib/tanyaekonomi
+CapabilityBoundingSet=
+AmbientCapabilities=

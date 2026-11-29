@@ -1,0 +1,37 @@
+[Unit]
+Description=TanyaEkonomi Next.js frontend
+After=network-online.target tanyaekonomi-api.service
+Wants=network-online.target
+Requires=tanyaekonomi-api.service
+
+[Service]
+Type=simple
+User=tanyaekonomi
+Group=tanyaekonomi
+WorkingDirectory=/opt/tanyaekonomi
+EnvironmentFile=/etc/tanyaekonomi/web.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/pnpm start -- -H 127.0.0.1 -p 3000
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ProtectClock=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+LockPersonality=true
+ReadOnlyPaths=/var/lib/tanyaekonomi
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

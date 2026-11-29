@@ -1,0 +1,3718 @@
+{
+  "schema_version": 1,
+  "source": "Generated from src/lib/registry.ts. Do not edit by hand; run pnpm registry:export.",
+  "datasets": [
+    {
+      "id": "opr_decisions",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/opr_decisions",
+      "csvUrl": "https://data.bnm.gov.my/dataset/opr_decisions.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/opr_decisions.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Overnight Policy Rate (OPR) Decisions",
+        "ms": "Keputusan Kadar Dasar Semalaman (OPR)"
+      },
+      "description": {
+        "en": "Every decision of the Monetary Policy Committee of Bank Negara Malaysia on the Overnight Policy Rate since May 2004, including the ceiling and floor rates of the interest rate corridor.",
+        "ms": "Setiap keputusan Jawatankuasa Dasar Monetari Bank Negara Malaysia mengenai Kadar Dasar Semalaman sejak Mei 2004, termasuk kadar siling dan lantai koridor kadar faedah."
+      },
+      "topic": {
+        "en": "Monetary policy",
+        "ms": "Dasar monetari"
+      },
+      "subtopic": {
+        "en": "Policy interest rate",
+        "ms": "Kadar faedah dasar"
+      },
+      "frequency": "event",
+      "methodology": {
+        "en": "This dataset records every OPR decision by the Monetary Policy Committee from 26 May 2004, including decisions where the OPR was maintained. Each decision is recorded on the date it was announced, together with the resulting OPR level. The ceiling and floor of the interest rate corridor are set 25 basis points above and below the OPR.",
+        "ms": "Set data ini merekodkan setiap keputusan OPR oleh Jawatankuasa Dasar Monetari dari 26 Mei 2004, termasuk keputusan untuk mengekalkan OPR. Setiap keputusan direkodkan pada tarikh ia diumumkan, bersama tahap OPR yang terhasil. Siling dan lantai koridor kadar faedah ditetapkan 25 mata asas di atas dan di bawah OPR."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Decision date",
+            "ms": "Tarikh keputusan"
+          },
+          "values": []
+        },
+        {
+          "name": "opr",
+          "label": {
+            "en": "Overnight Policy Rate",
+            "ms": "Kadar Dasar Semalaman"
+          },
+          "values": []
+        },
+        {
+          "name": "corridor_ceiling",
+          "label": {
+            "en": "Corridor ceiling",
+            "ms": "Siling koridor"
+          },
+          "values": []
+        },
+        {
+          "name": "corridor_floor",
+          "label": {
+            "en": "Corridor floor",
+            "ms": "Lantai koridor"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "opr",
+          "label": {
+            "en": "OPR",
+            "ms": "OPR"
+          },
+          "unit": "percent"
+        },
+        {
+          "name": "corridor_ceiling",
+          "label": {
+            "en": "Corridor ceiling",
+            "ms": "Siling koridor"
+          },
+          "unit": "percent"
+        },
+        {
+          "name": "corridor_floor",
+          "label": {
+            "en": "Corridor floor",
+            "ms": "Lantai koridor"
+          },
+          "unit": "percent"
+        }
+      ],
+      "series": [
+        {
+          "id": "opr",
+          "datasetId": "opr_decisions",
+          "label": {
+            "en": "Overnight Policy Rate (OPR)",
+            "ms": "Kadar Dasar Semalaman (OPR)"
+          },
+          "description": {
+            "en": "Overnight Policy Rate (OPR)",
+            "ms": "Kadar Dasar Semalaman (OPR)"
+          },
+          "filters": {},
+          "measure": "opr",
+          "unit": "percent",
+          "kind": "rate",
+          "aggregation": "none",
+          "chart": "step",
+          "aliases": [
+            "opr",
+            "overnight policy rate",
+            "kadar dasar semalaman",
+            "kadar dasar",
+            "policy rate",
+            "kadar faedah dasar",
+            "opr decisions"
+          ],
+          "keywords": [],
+          "default": true
+        },
+        {
+          "id": "opr_corridor_ceiling",
+          "datasetId": "opr_decisions",
+          "label": {
+            "en": "OPR corridor ceiling",
+            "ms": "Siling koridor OPR"
+          },
+          "description": {
+            "en": "OPR corridor ceiling",
+            "ms": "Siling koridor OPR"
+          },
+          "filters": {},
+          "measure": "corridor_ceiling",
+          "unit": "percent",
+          "kind": "rate",
+          "aggregation": "none",
+          "chart": "step",
+          "aliases": [
+            "corridor ceiling",
+            "siling koridor",
+            "ceiling rate",
+            "kadar siling"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "opr_corridor_floor",
+          "datasetId": "opr_decisions",
+          "label": {
+            "en": "OPR corridor floor",
+            "ms": "Lantai koridor OPR"
+          },
+          "description": {
+            "en": "OPR corridor floor",
+            "ms": "Lantai koridor OPR"
+          },
+          "filters": {},
+          "measure": "corridor_floor",
+          "unit": "percent",
+          "kind": "rate",
+          "aggregation": "none",
+          "chart": "step",
+          "aliases": [
+            "corridor floor",
+            "lantai koridor",
+            "floor rate",
+            "kadar lantai"
+          ],
+          "keywords": []
+        }
+      ],
+      "aliases": [
+        "opr",
+        "monetary policy",
+        "dasar monetari",
+        "interest rate",
+        "kadar faedah"
+      ],
+      "keywords": [
+        "opr",
+        "policy rate",
+        "kadar dasar",
+        "monetary policy",
+        "interest rate"
+      ],
+      "defaultSeriesId": "opr",
+      "notes": [
+        {
+          "en": "OPR decisions are irregular events. The step chart carries a rate forward for display only; the table lists the actual decisions.",
+          "ms": "Keputusan OPR ialah peristiwa tidak tetap. Carta langkah membawa kadar ke hadapan untuk paparan sahaja; jadual menyenaraikan keputusan sebenar."
+        }
+      ]
+    },
+    {
+      "id": "federal_finance_annual",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/federal_finance_annual",
+      "csvUrl": "https://data.bnm.gov.my/dataset/federal_finance_annual.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/federal_finance_annual.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Annual Federal Government Finance",
+        "ms": "Kewangan Kerajaan Persekutuan Tahunan"
+      },
+      "description": {
+        "en": "Federal Government revenue, expenditure, overall surplus or deficit and its financing for each year.",
+        "ms": "Hasil, perbelanjaan, lebihan atau defisit keseluruhan dan pembiayaan Kerajaan Persekutuan bagi setiap tahun."
+      },
+      "topic": {
+        "en": "Public finance",
+        "ms": "Kewangan awam"
+      },
+      "subtopic": {
+        "en": "Federal government finance",
+        "ms": "Kewangan kerajaan persekutuan"
+      },
+      "frequency": "annual",
+      "coverage": {
+        "en": "Federal Government",
+        "ms": "Kerajaan Persekutuan"
+      },
+      "methodology": {
+        "en": "Federal Government finance is compiled on a modified cash basis from accounting records provided by the Accountant General's Department. It covers budgetary units including ministries, departments and the judiciary, and excludes state and local governments and statutory bodies. Expenditure, repayments and the COVID-19 Fund are stored as negative values so components aggregate consistently; the TanyaEkonomi view shows operating and development expenditure as positive amounts and labels that transformation.",
+        "ms": "Kewangan Kerajaan Persekutuan disusun atas dasar tunai terubah suai daripada rekod perakaunan Jabatan Akauntan Negara. Ia merangkumi unit belanjawan termasuk kementerian, jabatan dan kehakiman, dan tidak termasuk kerajaan negeri, kerajaan tempatan dan badan berkanun. Perbelanjaan, bayaran balik dan Kumpulan Wang COVID-19 disimpan sebagai nilai negatif supaya komponen dapat dijumlahkan secara konsisten; paparan TanyaEkonomi menunjukkan perbelanjaan mengurus dan pembangunan sebagai nilai positif dan melabelkan transformasi tersebut."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Year",
+            "ms": "Tahun"
+          },
+          "values": []
+        },
+        {
+          "name": "item",
+          "label": {
+            "en": "Fiscal item",
+            "ms": "Item fiskal"
+          },
+          "values": [
+            {
+              "value": "overall_balance",
+              "label": {
+                "en": "Overall surplus / deficit(-)",
+                "ms": "Lebihan / defisit(-) keseluruhan"
+              }
+            },
+            {
+              "value": "overall_balance_current",
+              "label": {
+                "en": "Current balance",
+                "ms": "Imbangan semasa"
+              }
+            },
+            {
+              "value": "overall_balance_current_revenue",
+              "label": {
+                "en": "Revenue",
+                "ms": "Hasil"
+              }
+            },
+            {
+              "value": "overall_balance_current_opex",
+              "label": {
+                "en": "Operating expenditure",
+                "ms": "Perbelanjaan mengurus"
+              }
+            },
+            {
+              "value": "overall_balance_net_devex",
+              "label": {
+                "en": "Net development expenditure",
+                "ms": "Perbelanjaan pembangunan bersih"
+              }
+            },
+            {
+              "value": "overall_balance_net_devex_gross",
+              "label": {
+                "en": "Gross development expenditure",
+                "ms": "Perbelanjaan pembangunan kasar"
+              }
+            },
+            {
+              "value": "overall_balance_net_devex_loan_recoveries",
+              "label": {
+                "en": "Loan recoveries",
+                "ms": "Pemulihan pinjaman"
+              }
+            },
+            {
+              "value": "overall_balance_covid19_fund",
+              "label": {
+                "en": "COVID-19 Fund",
+                "ms": "Kumpulan Wang COVID-19"
+              }
+            },
+            {
+              "value": "net_domestic_borrowing",
+              "label": {
+                "en": "Net domestic borrowing",
+                "ms": "Pinjaman domestik bersih"
+              }
+            },
+            {
+              "value": "net_domestic_borrowing_gross",
+              "label": {
+                "en": "Gross domestic borrowing",
+                "ms": "Pinjaman domestik kasar"
+              }
+            },
+            {
+              "value": "net_domestic_borrowing_repayment",
+              "label": {
+                "en": "Domestic repayments",
+                "ms": "Bayaran balik domestik"
+              }
+            },
+            {
+              "value": "net_foreign_borrowing",
+              "label": {
+                "en": "Net foreign borrowing",
+                "ms": "Pinjaman asing bersih"
+              }
+            },
+            {
+              "value": "net_foreign_borrowing_gross",
+              "label": {
+                "en": "Gross foreign borrowing",
+                "ms": "Pinjaman asing kasar"
+              }
+            },
+            {
+              "value": "net_foreign_borrowing_repayment",
+              "label": {
+                "en": "Foreign repayments",
+                "ms": "Bayaran balik asing"
+              }
+            },
+            {
+              "value": "use_of_assets",
+              "label": {
+                "en": "Use of assets",
+                "ms": "Penggunaan aset"
+              }
+            }
+          ]
+        },
+        {
+          "name": "item_level",
+          "label": {
+            "en": "Item hierarchy level",
+            "ms": "Tahap hierarki item"
+          },
+          "values": [
+            {
+              "value": "0",
+              "label": {
+                "en": "Total",
+                "ms": "Jumlah"
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "en": "Part of total",
+                "ms": "Bahagian jumlah"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Part of subtotal",
+                "ms": "Bahagian subtotal"
+              }
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "label": {
+            "en": "Amount (RM)",
+            "ms": "Amaun (RM)"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "value",
+          "label": {
+            "en": "Amount",
+            "ms": "Amaun"
+          },
+          "unit": "rm"
+        }
+      ],
+      "series": [
+        {
+          "id": "federal_revenue",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Federal government revenue",
+            "ms": "Hasil kerajaan persekutuan"
+          },
+          "description": {
+            "en": "Federal government revenue",
+            "ms": "Hasil kerajaan persekutuan"
+          },
+          "filters": {
+            "item": "overall_balance_current_revenue"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "federal revenue",
+            "federal government revenue",
+            "government revenue",
+            "hasil kerajaan persekutuan",
+            "hasil persekutuan",
+            "hasil kerajaan",
+            "revenue"
+          ],
+          "keywords": [],
+          "default": true
+        },
+        {
+          "id": "federal_opex",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Federal operating expenditure",
+            "ms": "Perbelanjaan mengurus persekutuan"
+          },
+          "description": {
+            "en": "Federal operating expenditure",
+            "ms": "Perbelanjaan mengurus persekutuan"
+          },
+          "filters": {
+            "item": "overall_balance_current_opex"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "operating expenditure",
+            "federal operating expenditure",
+            "opex",
+            "perbelanjaan mengurus",
+            "perbelanjaan operasi"
+          ],
+          "keywords": [],
+          "displayMultiplier": -1,
+          "transform": "absolute_outflow",
+          "notes": [
+            {
+              "en": "The source records outflows as negative. This series is shown as a positive amount for readability.",
+              "ms": "Sumber merekodkan aliran keluar sebagai negatif. Siri ini dipaparkan sebagai amaun positif untuk keterbacaan."
+            }
+          ]
+        },
+        {
+          "id": "federal_devex",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Gross federal development expenditure",
+            "ms": "Perbelanjaan pembangunan kasar persekutuan"
+          },
+          "description": {
+            "en": "Gross federal development expenditure",
+            "ms": "Perbelanjaan pembangunan kasar persekutuan"
+          },
+          "filters": {
+            "item": "overall_balance_net_devex_gross"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "development expenditure",
+            "gross development expenditure",
+            "devex",
+            "perbelanjaan pembangunan",
+            "perbelanjaan pembangunan kasar"
+          ],
+          "keywords": [],
+          "displayMultiplier": -1,
+          "transform": "absolute_outflow",
+          "notes": [
+            {
+              "en": "The source records outflows as negative. This series is shown as a positive amount for readability.",
+              "ms": "Sumber merekodkan aliran keluar sebagai negatif. Siri ini dipaparkan sebagai amaun positif untuk keterbacaan."
+            }
+          ]
+        },
+        {
+          "id": "federal_balance",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Overall federal balance",
+            "ms": "Imbangan keseluruhan persekutuan"
+          },
+          "description": {
+            "en": "Overall federal balance",
+            "ms": "Imbangan keseluruhan persekutuan"
+          },
+          "filters": {
+            "item": "overall_balance"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "overall balance",
+            "fiscal balance",
+            "fiscal deficit",
+            "deficit",
+            "surplus",
+            "imbangan keseluruhan",
+            "defisit fiskal",
+            "lebihan",
+            "defisit"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "federal_current_balance",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Federal current balance",
+            "ms": "Imbangan semasa persekutuan"
+          },
+          "description": {
+            "en": "Federal current balance",
+            "ms": "Imbangan semasa persekutuan"
+          },
+          "filters": {
+            "item": "overall_balance_current"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "current balance",
+            "imbangan semasa"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "federal_domestic_borrowing",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Net domestic borrowing",
+            "ms": "Pinjaman domestik bersih"
+          },
+          "description": {
+            "en": "Net domestic borrowing",
+            "ms": "Pinjaman domestik bersih"
+          },
+          "filters": {
+            "item": "net_domestic_borrowing"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "domestic borrowing",
+            "net domestic borrowing",
+            "pinjaman domestik",
+            "pinjaman domestik bersih"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "federal_foreign_borrowing",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Net foreign borrowing",
+            "ms": "Pinjaman asing bersih"
+          },
+          "description": {
+            "en": "Net foreign borrowing",
+            "ms": "Pinjaman asing bersih"
+          },
+          "filters": {
+            "item": "net_foreign_borrowing"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "foreign borrowing",
+            "net foreign borrowing",
+            "pinjaman asing",
+            "pinjaman asing bersih"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "federal_use_of_assets",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "Use of assets",
+            "ms": "Penggunaan aset"
+          },
+          "description": {
+            "en": "Use of assets",
+            "ms": "Penggunaan aset"
+          },
+          "filters": {
+            "item": "use_of_assets"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "use of assets",
+            "penggunaan aset"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "federal_covid19_fund",
+          "datasetId": "federal_finance_annual",
+          "label": {
+            "en": "COVID-19 Fund",
+            "ms": "Kumpulan Wang COVID-19"
+          },
+          "description": {
+            "en": "COVID-19 Fund",
+            "ms": "Kumpulan Wang COVID-19"
+          },
+          "filters": {
+            "item": "overall_balance_covid19_fund"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "bar",
+          "aliases": [
+            "covid",
+            "covid-19 fund",
+            "kumpulan wang covid-19"
+          ],
+          "keywords": []
+        }
+      ],
+      "aliases": [
+        "federal finance",
+        "government finance",
+        "kewangan persekutuan",
+        "kewangan kerajaan",
+        "fiscal",
+        "hasil",
+        "perbelanjaan"
+      ],
+      "keywords": [
+        "revenue",
+        "expenditure",
+        "deficit",
+        "surplus",
+        "hasil",
+        "perbelanjaan",
+        "defisit",
+        "fiscal"
+      ],
+      "defaultSeriesId": "federal_revenue",
+      "notes": [
+        {
+          "en": "Totals and components are stored together. Do not sum rows across item levels; summing would double count.",
+          "ms": "Jumlah dan komponen disimpan bersama. Jangan jumlahkan baris merentas tahap item; penjumlahan akan mengira dua kali."
+        },
+        {
+          "en": "Values are in ringgit and are not scaled to thousands or millions. The display uses compact RM billion or million labels.",
+          "ms": "Nilai dalam ringgit dan tidak diskalakan kepada ribuan atau jutaan. Paparan menggunakan label RM bilion atau juta yang ringkas."
+        }
+      ]
+    },
+    {
+      "id": "payment_channels_monthly",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/payment_channels_monthly",
+      "csvUrl": "https://data.bnm.gov.my/dataset/payment_channels_monthly.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/payment_channels_monthly.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Payment Channels",
+        "ms": "Saluran Pembayaran"
+      },
+      "description": {
+        "en": "Monthly volume and value of selected payment channels: ATM, internet banking and mobile banking.",
+        "ms": "Jumlah dan nilai bulanan saluran pembayaran terpilih: ATM, perbankan internet dan perbankan mudah alih."
+      },
+      "topic": {
+        "en": "Payments",
+        "ms": "Pembayaran"
+      },
+      "subtopic": {
+        "en": "Payment channels",
+        "ms": "Saluran pembayaran"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "Monthly transaction volume and value are reported by payment channel. Level 0 channels are headline series; level 1 rows split internet banking into corporate and individual. The levels overlap and must not be summed together.",
+        "ms": "Jumlah dan nilai transaksi bulanan dilaporkan mengikut saluran pembayaran. Saluran tahap 0 ialah siri utama; baris tahap 1 memecahkan perbankan internet kepada korporat dan individu. Tahap ini bertindih dan tidak boleh dijumlahkan bersama."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Month",
+            "ms": "Bulan"
+          },
+          "values": []
+        },
+        {
+          "name": "channel",
+          "label": {
+            "en": "Payment channel",
+            "ms": "Saluran pembayaran"
+          },
+          "values": [
+            {
+              "value": "atm_cash_withdrawals",
+              "label": {
+                "en": "ATM cash withdrawals",
+                "ms": "Pengeluaran tunai ATM"
+              }
+            },
+            {
+              "value": "atm_financial_transactions",
+              "label": {
+                "en": "ATM financial transactions",
+                "ms": "Transaksi kewangan ATM"
+              }
+            },
+            {
+              "value": "internet_banking",
+              "label": {
+                "en": "Internet banking",
+                "ms": "Perbankan internet"
+              }
+            },
+            {
+              "value": "internet_banking_corporate",
+              "label": {
+                "en": "Internet banking (corporate)",
+                "ms": "Perbankan internet (korporat)"
+              }
+            },
+            {
+              "value": "internet_banking_individual",
+              "label": {
+                "en": "Internet banking (individual)",
+                "ms": "Perbankan internet (individu)"
+              }
+            },
+            {
+              "value": "mobile_banking",
+              "label": {
+                "en": "Mobile banking",
+                "ms": "Perbankan mudah alih"
+              }
+            }
+          ]
+        },
+        {
+          "name": "channel_level",
+          "label": {
+            "en": "Channel hierarchy level",
+            "ms": "Tahap hierarki saluran"
+          },
+          "values": [
+            {
+              "value": "0",
+              "label": {
+                "en": "Headline channel",
+                "ms": "Saluran utama"
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "en": "Sub-channel",
+                "ms": "Sub-saluran"
+              }
+            }
+          ]
+        },
+        {
+          "name": "volume",
+          "label": {
+            "en": "Volume (transactions)",
+            "ms": "Jumlah (transaksi)"
+          },
+          "values": []
+        },
+        {
+          "name": "value",
+          "label": {
+            "en": "Value (RM)",
+            "ms": "Nilai (RM)"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "volume",
+          "label": {
+            "en": "Volume",
+            "ms": "Jumlah"
+          },
+          "unit": "transactions"
+        },
+        {
+          "name": "value",
+          "label": {
+            "en": "Value",
+            "ms": "Nilai"
+          },
+          "unit": "rm"
+        }
+      ],
+      "series": [
+        {
+          "id": "mobile_banking_volume",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "Mobile banking transactions",
+            "ms": "Transaksi perbankan mudah alih"
+          },
+          "description": {
+            "en": "Mobile banking transactions",
+            "ms": "Transaksi perbankan mudah alih"
+          },
+          "filters": {
+            "channel": "mobile_banking"
+          },
+          "measure": "volume",
+          "unit": "transactions",
+          "kind": "count",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "mobile banking volume",
+            "mobile banking transactions",
+            "mobile banking",
+            "jumlah transaksi perbankan mudah alih",
+            "transaksi perbankan mudah alih",
+            "perbankan mudah alih"
+          ],
+          "keywords": [],
+          "default": true
+        },
+        {
+          "id": "mobile_banking_value",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "Mobile banking transaction value",
+            "ms": "Nilai transaksi perbankan mudah alih"
+          },
+          "description": {
+            "en": "Mobile banking transaction value",
+            "ms": "Nilai transaksi perbankan mudah alih"
+          },
+          "filters": {
+            "channel": "mobile_banking"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "mobile banking value",
+            "nilai perbankan mudah alih",
+            "nilai transaksi mobile banking"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "internet_banking_volume",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "Internet banking transactions",
+            "ms": "Transaksi perbankan internet"
+          },
+          "description": {
+            "en": "Internet banking transactions",
+            "ms": "Transaksi perbankan internet"
+          },
+          "filters": {
+            "channel": "internet_banking"
+          },
+          "measure": "volume",
+          "unit": "transactions",
+          "kind": "count",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "internet banking volume",
+            "internet banking transactions",
+            "online banking volume",
+            "jumlah transaksi perbankan internet",
+            "transaksi perbankan internet"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "internet_banking_value",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "Internet banking transaction value",
+            "ms": "Nilai transaksi perbankan internet"
+          },
+          "description": {
+            "en": "Internet banking transaction value",
+            "ms": "Nilai transaksi perbankan internet"
+          },
+          "filters": {
+            "channel": "internet_banking"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "internet banking value",
+            "online banking value",
+            "nilai perbankan internet"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "internet_banking_individual_volume",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "Individual internet banking transactions",
+            "ms": "Transaksi perbankan internet individu"
+          },
+          "description": {
+            "en": "Individual internet banking transactions",
+            "ms": "Transaksi perbankan internet individu"
+          },
+          "filters": {
+            "channel": "internet_banking_individual"
+          },
+          "measure": "volume",
+          "unit": "transactions",
+          "kind": "count",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "individual internet banking",
+            "internet banking individual",
+            "perbankan internet individu"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "internet_banking_corporate_volume",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "Corporate internet banking transactions",
+            "ms": "Transaksi perbankan internet korporat"
+          },
+          "description": {
+            "en": "Corporate internet banking transactions",
+            "ms": "Transaksi perbankan internet korporat"
+          },
+          "filters": {
+            "channel": "internet_banking_corporate"
+          },
+          "measure": "volume",
+          "unit": "transactions",
+          "kind": "count",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "corporate internet banking",
+            "internet banking corporate",
+            "perbankan internet korporat"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "atm_cash_withdrawals_value",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "ATM cash withdrawals value",
+            "ms": "Nilai pengeluaran tunai ATM"
+          },
+          "description": {
+            "en": "ATM cash withdrawals value",
+            "ms": "Nilai pengeluaran tunai ATM"
+          },
+          "filters": {
+            "channel": "atm_cash_withdrawals"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "flow",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "atm cash withdrawals",
+            "atm withdrawals",
+            "cash withdrawals",
+            "nilai pengeluaran tunai atm",
+            "pengeluaran tunai atm"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "atm_cash_withdrawals_volume",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "ATM cash withdrawal transactions",
+            "ms": "Transaksi pengeluaran tunai ATM"
+          },
+          "description": {
+            "en": "ATM cash withdrawal transactions",
+            "ms": "Transaksi pengeluaran tunai ATM"
+          },
+          "filters": {
+            "channel": "atm_cash_withdrawals"
+          },
+          "measure": "volume",
+          "unit": "transactions",
+          "kind": "count",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "atm withdrawal volume",
+            "jumlah pengeluaran tunai atm",
+            "transaksi pengeluaran tunai"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "atm_financial_transactions_volume",
+          "datasetId": "payment_channels_monthly",
+          "label": {
+            "en": "ATM financial transactions",
+            "ms": "Transaksi kewangan ATM"
+          },
+          "description": {
+            "en": "ATM financial transactions",
+            "ms": "Transaksi kewangan ATM"
+          },
+          "filters": {
+            "channel": "atm_financial_transactions"
+          },
+          "measure": "volume",
+          "unit": "transactions",
+          "kind": "count",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "atm financial transactions",
+            "atm transactions",
+            "transaksi kewangan atm",
+            "transaksi atm"
+          ],
+          "keywords": []
+        }
+      ],
+      "aliases": [
+        "payments",
+        "payment channels",
+        "digital payments",
+        "pembayaran",
+        "saluran pembayaran",
+        "perbankan internet",
+        "mobile banking"
+      ],
+      "keywords": [
+        "atm",
+        "internet banking",
+        "mobile banking",
+        "payment",
+        "transaksi",
+        "pembayaran"
+      ],
+      "defaultSeriesId": "mobile_banking_volume",
+      "notes": [
+        {
+          "en": "Channel hierarchy levels overlap. The engine will not sum a headline channel and its sub-channels.",
+          "ms": "Tahap hierarki saluran bertindih. Enjin tidak akan menjumlahkan saluran utama dengan sub-salarannya."
+        }
+      ]
+    },
+    {
+      "id": "external_reserves_monthly",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/external_reserves_monthly",
+      "csvUrl": "https://data.bnm.gov.my/dataset/external_reserves_monthly.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/external_reserves_monthly.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "International Reserves",
+        "ms": "Rizab Antarabangsa"
+      },
+      "description": {
+        "en": "Monthly international reserves and their components.",
+        "ms": "Rizab antarabangsa bulanan dan komponennya."
+      },
+      "topic": {
+        "en": "Reserves",
+        "ms": "Rizab"
+      },
+      "subtopic": {
+        "en": "International reserves",
+        "ms": "Rizab antarabangsa"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "Monthly reserve assets and liabilities are reported in ringgit. Net and gross concepts are distinct; components are stored in a hierarchy and must not be added across levels.",
+        "ms": "Aset dan liabiliti rizab bulanan dilaporkan dalam ringgit. Konsep bersih dan kasar adalah berbeza; komponen disimpan dalam hierarki dan tidak boleh ditambah merentas tahap."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Month",
+            "ms": "Bulan"
+          },
+          "values": []
+        },
+        {
+          "name": "item",
+          "label": {
+            "en": "Reserve item",
+            "ms": "Item rizab"
+          },
+          "values": [
+            {
+              "value": "net_official_reserves",
+              "label": {
+                "en": "Net official reserves",
+                "ms": "Rizab rasmi bersih"
+              }
+            },
+            {
+              "value": "net_international_reserves",
+              "label": {
+                "en": "Net international reserves",
+                "ms": "Rizab antarabangsa bersih"
+              }
+            },
+            {
+              "value": "net_international_reserves_gross",
+              "label": {
+                "en": "Gross international reserves",
+                "ms": "Rizab antarabangsa kasar"
+              }
+            },
+            {
+              "value": "net_international_reserves_gross_sdr",
+              "label": {
+                "en": "SDR holdings",
+                "ms": "Pegangan SDR"
+              }
+            },
+            {
+              "value": "net_international_reserves_gross_gold_fx",
+              "label": {
+                "en": "Gold and foreign exchange",
+                "ms": "Emas dan pertukaran asing"
+              }
+            },
+            {
+              "value": "net_international_reserves_gross_imf_position",
+              "label": {
+                "en": "IMF reserve position",
+                "ms": "Kedudukan rizab IMF"
+              }
+            },
+            {
+              "value": "net_international_reserves_liabilities",
+              "label": {
+                "en": "Reserve liabilities",
+                "ms": "Liabiliti rizab"
+              }
+            },
+            {
+              "value": "other_official_reserves",
+              "label": {
+                "en": "Other official reserves",
+                "ms": "Rizab rasmi lain"
+              }
+            }
+          ]
+        },
+        {
+          "name": "item_level",
+          "label": {
+            "en": "Item hierarchy level",
+            "ms": "Tahap hierarki item"
+          },
+          "values": [
+            {
+              "value": "0",
+              "label": {
+                "en": "Total",
+                "ms": "Jumlah"
+              }
+            },
+            {
+              "value": "1",
+              "label": {
+                "en": "Part of total",
+                "ms": "Bahagian jumlah"
+              }
+            },
+            {
+              "value": "2",
+              "label": {
+                "en": "Part of subtotal",
+                "ms": "Bahagian subtotal"
+              }
+            },
+            {
+              "value": "3",
+              "label": {
+                "en": "Part of component",
+                "ms": "Bahagian komponen"
+              }
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "label": {
+            "en": "Amount (RM)",
+            "ms": "Amaun (RM)"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "value",
+          "label": {
+            "en": "Amount",
+            "ms": "Amaun"
+          },
+          "unit": "rm"
+        }
+      ],
+      "series": [
+        {
+          "id": "net_international_reserves",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "Net international reserves",
+            "ms": "Rizab antarabangsa bersih"
+          },
+          "description": {
+            "en": "Net international reserves",
+            "ms": "Rizab antarabangsa bersih"
+          },
+          "filters": {
+            "item": "net_international_reserves"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "international reserves",
+            "net international reserves",
+            "reserves",
+            "rizab antarabangsa",
+            "rizab antarabangsa bersih",
+            "rizab"
+          ],
+          "keywords": [],
+          "default": true
+        },
+        {
+          "id": "gross_international_reserves",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "Gross international reserves",
+            "ms": "Rizab antarabangsa kasar"
+          },
+          "description": {
+            "en": "Gross international reserves",
+            "ms": "Rizab antarabangsa kasar"
+          },
+          "filters": {
+            "item": "net_international_reserves_gross"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "gross international reserves",
+            "rizab antarabangsa kasar",
+            "gross reserves"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "net_official_reserves",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "Net official reserves",
+            "ms": "Rizab rasmi bersih"
+          },
+          "description": {
+            "en": "Net official reserves",
+            "ms": "Rizab rasmi bersih"
+          },
+          "filters": {
+            "item": "net_official_reserves"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "official reserves",
+            "net official reserves",
+            "rizab rasmi",
+            "rizab rasmi bersih"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "reserves_gold_fx",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "Gold and foreign exchange reserves",
+            "ms": "Rizab emas dan pertukaran asing"
+          },
+          "description": {
+            "en": "Gold and foreign exchange reserves",
+            "ms": "Rizab emas dan pertukaran asing"
+          },
+          "filters": {
+            "item": "net_international_reserves_gross_gold_fx"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "gold and foreign exchange",
+            "gold reserves",
+            "foreign exchange reserves",
+            "rizab emas",
+            "rizab pertukaran asing"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "reserves_imf_position",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "IMF reserve position",
+            "ms": "Kedudukan rizab IMF"
+          },
+          "description": {
+            "en": "IMF reserve position",
+            "ms": "Kedudukan rizab IMF"
+          },
+          "filters": {
+            "item": "net_international_reserves_gross_imf_position"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "imf position",
+            "imf reserve position",
+            "kedudukan imf"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "reserves_sdr",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "SDR holdings",
+            "ms": "Pegangan SDR"
+          },
+          "description": {
+            "en": "SDR holdings",
+            "ms": "Pegangan SDR"
+          },
+          "filters": {
+            "item": "net_international_reserves_gross_sdr"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "sdr",
+            "sdr holdings",
+            "pegangan sdr"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "reserves_liabilities",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "Reserve liabilities",
+            "ms": "Liabiliti rizab"
+          },
+          "description": {
+            "en": "Reserve liabilities",
+            "ms": "Liabiliti rizab"
+          },
+          "filters": {
+            "item": "net_international_reserves_liabilities"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "reserve liabilities",
+            "liabiliti rizab"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "other_official_reserves",
+          "datasetId": "external_reserves_monthly",
+          "label": {
+            "en": "Other official reserves",
+            "ms": "Rizab rasmi lain"
+          },
+          "description": {
+            "en": "Other official reserves",
+            "ms": "Rizab rasmi lain"
+          },
+          "filters": {
+            "item": "other_official_reserves"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "other official reserves",
+            "rizab rasmi lain"
+          ],
+          "keywords": []
+        }
+      ],
+      "aliases": [
+        "reserves",
+        "rizab",
+        "international reserves",
+        "rizab antarabangsa",
+        "foreign exchange reserves"
+      ],
+      "keywords": [
+        "reserves",
+        "rizab",
+        "gold",
+        "sdr",
+        "imf",
+        "liabilities"
+      ],
+      "defaultSeriesId": "net_international_reserves",
+      "notes": [
+        {
+          "en": "Reserves are stock levels, not flows. Do not sum net and gross concepts.",
+          "ms": "Rizab ialah tahap stok, bukan aliran. Jangan jumlahkan konsep bersih dan kasar."
+        }
+      ]
+    },
+    {
+      "id": "kijang_emas_monthly",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/kijang_emas_monthly",
+      "csvUrl": "https://data.bnm.gov.my/dataset/kijang_emas_monthly.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/kijang_emas_monthly.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Kijang Emas Prices",
+        "ms": "Harga Kijang Emas"
+      },
+      "description": {
+        "en": "Monthly Kijang Emas buying and selling prices by coin weight.",
+        "ms": "Harga belian dan jualan Kijang Emas bulanan mengikut berat syiling."
+      },
+      "topic": {
+        "en": "Gold",
+        "ms": "Emas"
+      },
+      "subtopic": {
+        "en": "Kijang Emas",
+        "ms": "Kijang Emas"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "Kijang Emas is Bank Negara Malaysia's gold bullion coin. Prices are quoted in ringgit for each coin weight, with end-of-period and monthly average buying and selling prices. A one-ounce coin price is per ounce; fractional coins are priced per coin.",
+        "ms": "Kijang Emas ialah syiling emas jongkong Bank Negara Malaysia. Harga disebut dalam ringgit bagi setiap berat syiling, dengan harga belian dan jualan akhir tempoh serta purata bulanan. Harga syiling satu auns ialah per auns; syiling pecahan dihargai per syiling."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Month",
+            "ms": "Bulan"
+          },
+          "values": []
+        },
+        {
+          "name": "weight",
+          "label": {
+            "en": "Coin weight",
+            "ms": "Berat syiling"
+          },
+          "values": [
+            {
+              "value": "one_oz",
+              "label": {
+                "en": "1 ounce",
+                "ms": "1 auns"
+              }
+            },
+            {
+              "value": "half_oz",
+              "label": {
+                "en": "1/2 ounce",
+                "ms": "1/2 auns"
+              }
+            },
+            {
+              "value": "quarter_oz",
+              "label": {
+                "en": "1/4 ounce",
+                "ms": "1/4 auns"
+              }
+            }
+          ]
+        },
+        {
+          "name": "selling_end_of_period",
+          "label": {
+            "en": "Selling price, end of period",
+            "ms": "Harga jualan, akhir tempoh"
+          },
+          "values": []
+        },
+        {
+          "name": "selling_average",
+          "label": {
+            "en": "Selling price, monthly average",
+            "ms": "Harga jualan, purata bulanan"
+          },
+          "values": []
+        },
+        {
+          "name": "buying_end_of_period",
+          "label": {
+            "en": "Buying price, end of period",
+            "ms": "Harga belian, akhir tempoh"
+          },
+          "values": []
+        },
+        {
+          "name": "buying_average",
+          "label": {
+            "en": "Buying price, monthly average",
+            "ms": "Harga belian, purata bulanan"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "selling_end_of_period",
+          "label": {
+            "en": "Selling price",
+            "ms": "Harga jualan"
+          },
+          "unit": "myr_per_ounce"
+        },
+        {
+          "name": "buying_end_of_period",
+          "label": {
+            "en": "Buying price",
+            "ms": "Harga belian"
+          },
+          "unit": "myr_per_ounce"
+        }
+      ],
+      "series": [
+        {
+          "id": "kijang_emas_one_oz_selling",
+          "datasetId": "kijang_emas_monthly",
+          "label": {
+            "en": "Kijang Emas 1 oz selling price",
+            "ms": "Harga jualan Kijang Emas 1 auns"
+          },
+          "description": {
+            "en": "Kijang Emas 1 oz selling price",
+            "ms": "Harga jualan Kijang Emas 1 auns"
+          },
+          "filters": {
+            "weight": "one_oz"
+          },
+          "measure": "selling_end_of_period",
+          "unit": "myr_per_ounce",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "gold price",
+            "gold",
+            "kijang emas",
+            "harga emas",
+            "emas",
+            "1 oz gold",
+            "gold 1 oz",
+            "harga kijang emas"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per 1 oz coin",
+            "ms": "RM per syiling 1 auns"
+          },
+          "default": true
+        },
+        {
+          "id": "kijang_emas_one_oz_buying",
+          "datasetId": "kijang_emas_monthly",
+          "label": {
+            "en": "Kijang Emas 1 oz buying price",
+            "ms": "Harga belian Kijang Emas 1 auns"
+          },
+          "description": {
+            "en": "Kijang Emas 1 oz buying price",
+            "ms": "Harga belian Kijang Emas 1 auns"
+          },
+          "filters": {
+            "weight": "one_oz"
+          },
+          "measure": "buying_end_of_period",
+          "unit": "myr_per_ounce",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "gold buying price",
+            "harga belian emas",
+            "kijang emas buying"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per 1 oz coin",
+            "ms": "RM per syiling 1 auns"
+          }
+        },
+        {
+          "id": "kijang_emas_half_oz_selling",
+          "datasetId": "kijang_emas_monthly",
+          "label": {
+            "en": "Kijang Emas 1/2 oz selling price",
+            "ms": "Harga jualan Kijang Emas 1/2 auns"
+          },
+          "description": {
+            "en": "Kijang Emas 1/2 oz selling price",
+            "ms": "Harga jualan Kijang Emas 1/2 auns"
+          },
+          "filters": {
+            "weight": "half_oz"
+          },
+          "measure": "selling_end_of_period",
+          "unit": "myr_per_ounce",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "half oz gold",
+            "1/2 oz gold",
+            "kijang emas half",
+            "emas setengah auns"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per 1/2 oz coin",
+            "ms": "RM per syiling 1/2 auns"
+          }
+        },
+        {
+          "id": "kijang_emas_quarter_oz_selling",
+          "datasetId": "kijang_emas_monthly",
+          "label": {
+            "en": "Kijang Emas 1/4 oz selling price",
+            "ms": "Harga jualan Kijang Emas 1/4 auns"
+          },
+          "description": {
+            "en": "Kijang Emas 1/4 oz selling price",
+            "ms": "Harga jualan Kijang Emas 1/4 auns"
+          },
+          "filters": {
+            "weight": "quarter_oz"
+          },
+          "measure": "selling_end_of_period",
+          "unit": "myr_per_ounce",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "quarter oz gold",
+            "1/4 oz gold",
+            "kijang emas quarter",
+            "emas suku auns"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per 1/4 oz coin",
+            "ms": "RM per syiling 1/4 auns"
+          }
+        }
+      ],
+      "aliases": [
+        "gold",
+        "emas",
+        "kijang emas",
+        "gold price",
+        "harga emas"
+      ],
+      "keywords": [
+        "gold",
+        "emas",
+        "kijang",
+        "bullion",
+        "harga emas"
+      ],
+      "defaultSeriesId": "kijang_emas_one_oz_selling",
+      "notes": [
+        {
+          "en": "Fractional Kijang Emas coins are priced per coin, not per ounce. The one-ounce series is the per-ounce price.",
+          "ms": "Syiling Kijang Emas pecahan dihargai per syiling, bukan per auns. Siri satu auns ialah harga per auns."
+        }
+      ]
+    },
+    {
+      "id": "srr_decisions",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/srr_decisions",
+      "csvUrl": "https://data.bnm.gov.my/dataset/srr_decisions.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/srr_decisions.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Statutory Reserve Requirement (SRR) Decisions",
+        "ms": "Keputusan Nisbah Rizab Berkanun (SRR)"
+      },
+      "description": {
+        "en": "Statutory Reserve Requirement decisions by institution, including liquidity ratios.",
+        "ms": "Keputusan Nisbah Rizab Berkanun mengikut institusi, termasuk nisbah mudah tunai."
+      },
+      "topic": {
+        "en": "Monetary policy",
+        "ms": "Dasar monetari"
+      },
+      "subtopic": {
+        "en": "Statutory reserve requirement",
+        "ms": "Nisbah rizab berkanun"
+      },
+      "frequency": "event",
+      "methodology": {
+        "en": "The SRR is the minimum proportion of eligible liabilities that banking institutions must hold as reserves with Bank Negara Malaysia. This dataset records SRR decisions and related liquidity ratios by institution type. It is not the same as the OPR.",
+        "ms": "SRR ialah bahagian minimum liabiliti layak yang mesti dipegang oleh institusi perbankan sebagai rizab dengan Bank Negara Malaysia. Set data ini merekodkan keputusan SRR dan nisbah mudah tunai berkaitan mengikut jenis institusi. Ia berbeza daripada OPR."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Decision date",
+            "ms": "Tarikh keputusan"
+          },
+          "values": []
+        },
+        {
+          "name": "institution",
+          "label": {
+            "en": "Institution type",
+            "ms": "Jenis institusi"
+          },
+          "values": [
+            {
+              "value": "commercial_banks",
+              "label": {
+                "en": "Commercial banks",
+                "ms": "Bank perdagangan"
+              }
+            },
+            {
+              "value": "finance_companies",
+              "label": {
+                "en": "Finance companies",
+                "ms": "Syarikat kewangan"
+              }
+            },
+            {
+              "value": "merchant_banks",
+              "label": {
+                "en": "Merchant banks",
+                "ms": "Bank saudagar"
+              }
+            }
+          ]
+        },
+        {
+          "name": "srr",
+          "label": {
+            "en": "Statutory reserve requirement",
+            "ms": "Nisbah rizab berkanun"
+          },
+          "values": []
+        },
+        {
+          "name": "liquidity_ratio",
+          "label": {
+            "en": "Liquidity ratio",
+            "ms": "Nisbah mudah tunai"
+          },
+          "values": []
+        },
+        {
+          "name": "liquidity_ratio_upper",
+          "label": {
+            "en": "Liquidity ratio upper bound",
+            "ms": "Had atas nisbah mudah tunai"
+          },
+          "values": []
+        },
+        {
+          "name": "primary_liquidity_ratio",
+          "label": {
+            "en": "Primary liquidity ratio",
+            "ms": "Nisbah mudah tunai utama"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "srr",
+          "label": {
+            "en": "SRR",
+            "ms": "SRR"
+          },
+          "unit": "percent"
+        }
+      ],
+      "series": [
+        {
+          "id": "srr_commercial_banks",
+          "datasetId": "srr_decisions",
+          "label": {
+            "en": "SRR for commercial banks",
+            "ms": "SRR bank perdagangan"
+          },
+          "description": {
+            "en": "SRR for commercial banks",
+            "ms": "SRR bank perdagangan"
+          },
+          "filters": {
+            "institution": "commercial_banks"
+          },
+          "measure": "srr",
+          "unit": "percent",
+          "kind": "rate",
+          "aggregation": "none",
+          "chart": "step",
+          "aliases": [
+            "srr",
+            "statutory reserve requirement",
+            "reserve requirement",
+            "nisbah rizab berkanun",
+            "kadar srr",
+            "srr commercial banks"
+          ],
+          "keywords": [],
+          "default": true
+        },
+        {
+          "id": "srr_finance_companies",
+          "datasetId": "srr_decisions",
+          "label": {
+            "en": "SRR for finance companies",
+            "ms": "SRR syarikat kewangan"
+          },
+          "description": {
+            "en": "SRR for finance companies",
+            "ms": "SRR syarikat kewangan"
+          },
+          "filters": {
+            "institution": "finance_companies"
+          },
+          "measure": "srr",
+          "unit": "percent",
+          "kind": "rate",
+          "aggregation": "none",
+          "chart": "step",
+          "aliases": [
+            "srr finance companies",
+            "srr syarikat kewangan"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "srr_merchant_banks",
+          "datasetId": "srr_decisions",
+          "label": {
+            "en": "SRR for merchant banks",
+            "ms": "SRR bank saudagar"
+          },
+          "description": {
+            "en": "SRR for merchant banks",
+            "ms": "SRR bank saudagar"
+          },
+          "filters": {
+            "institution": "merchant_banks"
+          },
+          "measure": "srr",
+          "unit": "percent",
+          "kind": "rate",
+          "aggregation": "none",
+          "chart": "step",
+          "aliases": [
+            "srr merchant banks",
+            "srr bank saudagar"
+          ],
+          "keywords": []
+        }
+      ],
+      "aliases": [
+        "srr",
+        "statutory reserve requirement",
+        "nisbah rizab berkanun",
+        "reserve requirement"
+      ],
+      "keywords": [
+        "srr",
+        "reserve requirement",
+        "rizab berkanun",
+        "liquidity ratio"
+      ],
+      "defaultSeriesId": "srr_commercial_banks",
+      "notes": [
+        {
+          "en": "SRR decisions are irregular events. The step chart carries the rate forward for display only.",
+          "ms": "Keputusan SRR ialah peristiwa tidak tetap. Carta langkah membawa kadar ke hadapan untuk paparan sahaja."
+        }
+      ]
+    },
+    {
+      "id": "exchangerates",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/exchangerates",
+      "csvUrl": "https://data.bnm.gov.my/dataset/exchangerates.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/exchangerates.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Exchange Rates",
+        "ms": "Kadar Pertukaran"
+      },
+      "description": {
+        "en": "Monthly exchange rates for selected currencies against the ringgit, with average, end, high, low and start indicators.",
+        "ms": "Kadar pertukaran bulanan bagi mata wang terpilih berbanding ringgit, dengan penunjuk purata, akhir, tertinggi, terendah dan awal."
+      },
+      "topic": {
+        "en": "Exchange rates",
+        "ms": "Kadar pertukaran"
+      },
+      "subtopic": {
+        "en": "Ringgit exchange rates",
+        "ms": "Kadar pertukaran ringgit"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "Monthly exchange rates are published by Bank Negara Malaysia. Values are quoted as ringgit per one unit of foreign currency. A request written as MYR/USD is ambiguous; TanyaEkonomi states the quote direction explicitly and does not silently invert it.",
+        "ms": "Kadar pertukaran bulanan diterbitkan oleh Bank Negara Malaysia. Nilai disebut sebagai ringgit per satu unit mata wang asing. Permintaan yang ditulis sebagai MYR/USD adalah kabur; TanyaEkonomi menyatakan arah sebutan secara jelas dan tidak menyongsangkannya secara senyap."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Month",
+            "ms": "Bulan"
+          },
+          "values": []
+        },
+        {
+          "name": "indicator",
+          "label": {
+            "en": "Indicator",
+            "ms": "Penunjuk"
+          },
+          "values": [
+            {
+              "value": "avg",
+              "label": {
+                "en": "monthly average",
+                "ms": "purata bulanan"
+              }
+            },
+            {
+              "value": "end",
+              "label": {
+                "en": "end of period",
+                "ms": "akhir tempoh"
+              }
+            },
+            {
+              "value": "high",
+              "label": {
+                "en": "monthly high",
+                "ms": "tertinggi bulanan"
+              }
+            },
+            {
+              "value": "low",
+              "label": {
+                "en": "monthly low",
+                "ms": "terendah bulanan"
+              }
+            },
+            {
+              "value": "start",
+              "label": {
+                "en": "start of period",
+                "ms": "awal tempoh"
+              }
+            }
+          ]
+        },
+        {
+          "name": "currency",
+          "label": {
+            "en": "Currency",
+            "ms": "Mata wang"
+          },
+          "values": [
+            {
+              "value": "USD",
+              "label": {
+                "en": "US dollar",
+                "ms": "dolar Amerika Syarikat"
+              }
+            },
+            {
+              "value": "SGD",
+              "label": {
+                "en": "Singapore dollar",
+                "ms": "dolar Singapura"
+              }
+            },
+            {
+              "value": "EUR",
+              "label": {
+                "en": "euro",
+                "ms": "euro"
+              }
+            },
+            {
+              "value": "GBP",
+              "label": {
+                "en": "pound sterling",
+                "ms": "paun sterling"
+              }
+            },
+            {
+              "value": "CNY",
+              "label": {
+                "en": "Chinese yuan",
+                "ms": "yuan China"
+              }
+            },
+            {
+              "value": "JPY",
+              "label": {
+                "en": "Japanese yen",
+                "ms": "yen Jepun"
+              }
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "name": "USD",
+          "label": {
+            "en": "US dollar",
+            "ms": "dolar Amerika Syarikat"
+          },
+          "unit": "myr_per_fx"
+        },
+        {
+          "name": "SGD",
+          "label": {
+            "en": "Singapore dollar",
+            "ms": "dolar Singapura"
+          },
+          "unit": "myr_per_fx"
+        },
+        {
+          "name": "EUR",
+          "label": {
+            "en": "euro",
+            "ms": "euro"
+          },
+          "unit": "myr_per_fx"
+        },
+        {
+          "name": "GBP",
+          "label": {
+            "en": "pound sterling",
+            "ms": "paun sterling"
+          },
+          "unit": "myr_per_fx"
+        },
+        {
+          "name": "CNY",
+          "label": {
+            "en": "Chinese yuan",
+            "ms": "yuan China"
+          },
+          "unit": "myr_per_fx"
+        },
+        {
+          "name": "JPY",
+          "label": {
+            "en": "Japanese yen",
+            "ms": "yen Jepun"
+          },
+          "unit": "myr_per_fx"
+        }
+      ],
+      "series": [
+        {
+          "id": "usd_myr_avg",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "USD/MYR, monthly average (RM per USD)",
+            "ms": "USD/MYR, purata bulanan (RM per USD)"
+          },
+          "description": {
+            "en": "US dollar against the ringgit, monthly average. Quoted as ringgit per one USD.",
+            "ms": "dolar Amerika Syarikat berbanding ringgit, purata bulanan. Disebut sebagai ringgit per satu USD."
+          },
+          "filters": {
+            "indicator": "avg"
+          },
+          "measure": "USD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "usd myr",
+            "usd/myr",
+            "myr usd",
+            "usd",
+            "us dollar",
+            "dolar amerika",
+            "dolar as",
+            "greenback",
+            "kadar usd",
+            "kadar pertukaran usd",
+            "usd exchange rate"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per USD",
+            "ms": "RM per USD"
+          },
+          "precision": 4,
+          "default": true
+        },
+        {
+          "id": "usd_myr_end",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "USD/MYR, end of period (RM per USD)",
+            "ms": "USD/MYR, akhir tempoh (RM per USD)"
+          },
+          "description": {
+            "en": "US dollar against the ringgit, end of period. Quoted as ringgit per one USD.",
+            "ms": "dolar Amerika Syarikat berbanding ringgit, akhir tempoh. Disebut sebagai ringgit per satu USD."
+          },
+          "filters": {
+            "indicator": "end"
+          },
+          "measure": "USD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "usd myr end",
+            "usd/myr end",
+            "myr usd end",
+            "usd end",
+            "us dollar end",
+            "dolar amerika end",
+            "dolar as end",
+            "greenback end",
+            "usd myr end",
+            "usd/myr end",
+            "myr usd end",
+            "usd end",
+            "us dollar end",
+            "dolar amerika end",
+            "dolar as end",
+            "greenback end",
+            "usd myr end of period",
+            "usd/myr end of period",
+            "myr usd end of period",
+            "usd end of period",
+            "us dollar end of period",
+            "dolar amerika end of period",
+            "dolar as end of period",
+            "greenback end of period",
+            "usd myr akhir tempoh",
+            "usd/myr akhir tempoh",
+            "myr usd akhir tempoh",
+            "usd akhir tempoh",
+            "us dollar akhir tempoh",
+            "dolar amerika akhir tempoh",
+            "dolar as akhir tempoh",
+            "greenback akhir tempoh",
+            "usd end",
+            "end usd"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per USD",
+            "ms": "RM per USD"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "usd_myr_high",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "USD/MYR, monthly high (RM per USD)",
+            "ms": "USD/MYR, tertinggi bulanan (RM per USD)"
+          },
+          "description": {
+            "en": "US dollar against the ringgit, monthly high. Quoted as ringgit per one USD.",
+            "ms": "dolar Amerika Syarikat berbanding ringgit, tertinggi bulanan. Disebut sebagai ringgit per satu USD."
+          },
+          "filters": {
+            "indicator": "high"
+          },
+          "measure": "USD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "usd myr high",
+            "usd/myr high",
+            "myr usd high",
+            "usd high",
+            "us dollar high",
+            "dolar amerika high",
+            "dolar as high",
+            "greenback high",
+            "usd myr high",
+            "usd/myr high",
+            "myr usd high",
+            "usd high",
+            "us dollar high",
+            "dolar amerika high",
+            "dolar as high",
+            "greenback high",
+            "usd myr tertinggi",
+            "usd/myr tertinggi",
+            "myr usd tertinggi",
+            "usd tertinggi",
+            "us dollar tertinggi",
+            "dolar amerika tertinggi",
+            "dolar as tertinggi",
+            "greenback tertinggi",
+            "usd high",
+            "high usd"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per USD",
+            "ms": "RM per USD"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "usd_myr_low",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "USD/MYR, monthly low (RM per USD)",
+            "ms": "USD/MYR, terendah bulanan (RM per USD)"
+          },
+          "description": {
+            "en": "US dollar against the ringgit, monthly low. Quoted as ringgit per one USD.",
+            "ms": "dolar Amerika Syarikat berbanding ringgit, terendah bulanan. Disebut sebagai ringgit per satu USD."
+          },
+          "filters": {
+            "indicator": "low"
+          },
+          "measure": "USD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "usd myr low",
+            "usd/myr low",
+            "myr usd low",
+            "usd low",
+            "us dollar low",
+            "dolar amerika low",
+            "dolar as low",
+            "greenback low",
+            "usd myr low",
+            "usd/myr low",
+            "myr usd low",
+            "usd low",
+            "us dollar low",
+            "dolar amerika low",
+            "dolar as low",
+            "greenback low",
+            "usd myr terendah",
+            "usd/myr terendah",
+            "myr usd terendah",
+            "usd terendah",
+            "us dollar terendah",
+            "dolar amerika terendah",
+            "dolar as terendah",
+            "greenback terendah",
+            "usd low",
+            "low usd"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per USD",
+            "ms": "RM per USD"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "usd_myr_start",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "USD/MYR, start of period (RM per USD)",
+            "ms": "USD/MYR, awal tempoh (RM per USD)"
+          },
+          "description": {
+            "en": "US dollar against the ringgit, start of period. Quoted as ringgit per one USD.",
+            "ms": "dolar Amerika Syarikat berbanding ringgit, awal tempoh. Disebut sebagai ringgit per satu USD."
+          },
+          "filters": {
+            "indicator": "start"
+          },
+          "measure": "USD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "usd myr start",
+            "usd/myr start",
+            "myr usd start",
+            "usd start",
+            "us dollar start",
+            "dolar amerika start",
+            "dolar as start",
+            "greenback start",
+            "usd myr start",
+            "usd/myr start",
+            "myr usd start",
+            "usd start",
+            "us dollar start",
+            "dolar amerika start",
+            "dolar as start",
+            "greenback start",
+            "usd myr awal tempoh",
+            "usd/myr awal tempoh",
+            "myr usd awal tempoh",
+            "usd awal tempoh",
+            "us dollar awal tempoh",
+            "dolar amerika awal tempoh",
+            "dolar as awal tempoh",
+            "greenback awal tempoh",
+            "usd start",
+            "start usd"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per USD",
+            "ms": "RM per USD"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "sgd_myr_avg",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "SGD/MYR, monthly average (RM per SGD)",
+            "ms": "SGD/MYR, purata bulanan (RM per SGD)"
+          },
+          "description": {
+            "en": "Singapore dollar against the ringgit, monthly average. Quoted as ringgit per one SGD.",
+            "ms": "dolar Singapura berbanding ringgit, purata bulanan. Disebut sebagai ringgit per satu SGD."
+          },
+          "filters": {
+            "indicator": "avg"
+          },
+          "measure": "SGD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "sgd myr",
+            "sgd/myr",
+            "myr sgd",
+            "sgd",
+            "singapore dollar",
+            "dolar singapura",
+            "kadar sgd",
+            "kadar pertukaran sgd",
+            "sgd exchange rate"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per SGD",
+            "ms": "RM per SGD"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "sgd_myr_end",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "SGD/MYR, end of period (RM per SGD)",
+            "ms": "SGD/MYR, akhir tempoh (RM per SGD)"
+          },
+          "description": {
+            "en": "Singapore dollar against the ringgit, end of period. Quoted as ringgit per one SGD.",
+            "ms": "dolar Singapura berbanding ringgit, akhir tempoh. Disebut sebagai ringgit per satu SGD."
+          },
+          "filters": {
+            "indicator": "end"
+          },
+          "measure": "SGD",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "sgd myr end",
+            "sgd/myr end",
+            "myr sgd end",
+            "sgd end",
+            "singapore dollar end",
+            "dolar singapura end",
+            "sgd myr end",
+            "sgd/myr end",
+            "myr sgd end",
+            "sgd end",
+            "singapore dollar end",
+            "dolar singapura end",
+            "sgd myr end of period",
+            "sgd/myr end of period",
+            "myr sgd end of period",
+            "sgd end of period",
+            "singapore dollar end of period",
+            "dolar singapura end of period",
+            "sgd myr akhir tempoh",
+            "sgd/myr akhir tempoh",
+            "myr sgd akhir tempoh",
+            "sgd akhir tempoh",
+            "singapore dollar akhir tempoh",
+            "dolar singapura akhir tempoh",
+            "sgd end",
+            "end sgd"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per SGD",
+            "ms": "RM per SGD"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "eur_myr_avg",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "EUR/MYR, monthly average (RM per EUR)",
+            "ms": "EUR/MYR, purata bulanan (RM per EUR)"
+          },
+          "description": {
+            "en": "euro against the ringgit, monthly average. Quoted as ringgit per one EUR.",
+            "ms": "euro berbanding ringgit, purata bulanan. Disebut sebagai ringgit per satu EUR."
+          },
+          "filters": {
+            "indicator": "avg"
+          },
+          "measure": "EUR",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "eur myr",
+            "eur/myr",
+            "myr eur",
+            "eur",
+            "euro",
+            "kadar eur",
+            "kadar pertukaran eur",
+            "eur exchange rate"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per EUR",
+            "ms": "RM per EUR"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "eur_myr_end",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "EUR/MYR, end of period (RM per EUR)",
+            "ms": "EUR/MYR, akhir tempoh (RM per EUR)"
+          },
+          "description": {
+            "en": "euro against the ringgit, end of period. Quoted as ringgit per one EUR.",
+            "ms": "euro berbanding ringgit, akhir tempoh. Disebut sebagai ringgit per satu EUR."
+          },
+          "filters": {
+            "indicator": "end"
+          },
+          "measure": "EUR",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "eur myr end",
+            "eur/myr end",
+            "myr eur end",
+            "eur end",
+            "euro end",
+            "eur myr end",
+            "eur/myr end",
+            "myr eur end",
+            "eur end",
+            "euro end",
+            "eur myr end of period",
+            "eur/myr end of period",
+            "myr eur end of period",
+            "eur end of period",
+            "euro end of period",
+            "eur myr akhir tempoh",
+            "eur/myr akhir tempoh",
+            "myr eur akhir tempoh",
+            "eur akhir tempoh",
+            "euro akhir tempoh",
+            "eur end",
+            "end eur"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per EUR",
+            "ms": "RM per EUR"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "gbp_myr_avg",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "GBP/MYR, monthly average (RM per GBP)",
+            "ms": "GBP/MYR, purata bulanan (RM per GBP)"
+          },
+          "description": {
+            "en": "pound sterling against the ringgit, monthly average. Quoted as ringgit per one GBP.",
+            "ms": "paun sterling berbanding ringgit, purata bulanan. Disebut sebagai ringgit per satu GBP."
+          },
+          "filters": {
+            "indicator": "avg"
+          },
+          "measure": "GBP",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "gbp myr",
+            "gbp/myr",
+            "myr gbp",
+            "gbp",
+            "pound",
+            "sterling",
+            "paun",
+            "kadar gbp",
+            "kadar pertukaran gbp",
+            "gbp exchange rate"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per GBP",
+            "ms": "RM per GBP"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "gbp_myr_end",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "GBP/MYR, end of period (RM per GBP)",
+            "ms": "GBP/MYR, akhir tempoh (RM per GBP)"
+          },
+          "description": {
+            "en": "pound sterling against the ringgit, end of period. Quoted as ringgit per one GBP.",
+            "ms": "paun sterling berbanding ringgit, akhir tempoh. Disebut sebagai ringgit per satu GBP."
+          },
+          "filters": {
+            "indicator": "end"
+          },
+          "measure": "GBP",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "gbp myr end",
+            "gbp/myr end",
+            "myr gbp end",
+            "gbp end",
+            "pound end",
+            "sterling end",
+            "paun end",
+            "gbp myr end",
+            "gbp/myr end",
+            "myr gbp end",
+            "gbp end",
+            "pound end",
+            "sterling end",
+            "paun end",
+            "gbp myr end of period",
+            "gbp/myr end of period",
+            "myr gbp end of period",
+            "gbp end of period",
+            "pound end of period",
+            "sterling end of period",
+            "paun end of period",
+            "gbp myr akhir tempoh",
+            "gbp/myr akhir tempoh",
+            "myr gbp akhir tempoh",
+            "gbp akhir tempoh",
+            "pound akhir tempoh",
+            "sterling akhir tempoh",
+            "paun akhir tempoh",
+            "gbp end",
+            "end gbp"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per GBP",
+            "ms": "RM per GBP"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "cny_myr_avg",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "CNY/MYR, monthly average (RM per CNY)",
+            "ms": "CNY/MYR, purata bulanan (RM per CNY)"
+          },
+          "description": {
+            "en": "Chinese yuan against the ringgit, monthly average. Quoted as ringgit per one CNY.",
+            "ms": "yuan China berbanding ringgit, purata bulanan. Disebut sebagai ringgit per satu CNY."
+          },
+          "filters": {
+            "indicator": "avg"
+          },
+          "measure": "CNY",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "cny myr",
+            "cny/myr",
+            "myr cny",
+            "cny",
+            "yuan",
+            "renminbi",
+            "rmb",
+            "kadar cny",
+            "kadar pertukaran cny",
+            "cny exchange rate"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per CNY",
+            "ms": "RM per CNY"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "cny_myr_end",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "CNY/MYR, end of period (RM per CNY)",
+            "ms": "CNY/MYR, akhir tempoh (RM per CNY)"
+          },
+          "description": {
+            "en": "Chinese yuan against the ringgit, end of period. Quoted as ringgit per one CNY.",
+            "ms": "yuan China berbanding ringgit, akhir tempoh. Disebut sebagai ringgit per satu CNY."
+          },
+          "filters": {
+            "indicator": "end"
+          },
+          "measure": "CNY",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "cny myr end",
+            "cny/myr end",
+            "myr cny end",
+            "cny end",
+            "yuan end",
+            "renminbi end",
+            "rmb end",
+            "cny myr end",
+            "cny/myr end",
+            "myr cny end",
+            "cny end",
+            "yuan end",
+            "renminbi end",
+            "rmb end",
+            "cny myr end of period",
+            "cny/myr end of period",
+            "myr cny end of period",
+            "cny end of period",
+            "yuan end of period",
+            "renminbi end of period",
+            "rmb end of period",
+            "cny myr akhir tempoh",
+            "cny/myr akhir tempoh",
+            "myr cny akhir tempoh",
+            "cny akhir tempoh",
+            "yuan akhir tempoh",
+            "renminbi akhir tempoh",
+            "rmb akhir tempoh",
+            "cny end",
+            "end cny"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per CNY",
+            "ms": "RM per CNY"
+          },
+          "precision": 4,
+          "default": false
+        },
+        {
+          "id": "jpy_myr_avg",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "JPY/MYR, monthly average (RM per JPY)",
+            "ms": "JPY/MYR, purata bulanan (RM per JPY)"
+          },
+          "description": {
+            "en": "Japanese yen against the ringgit, monthly average. Quoted as ringgit per one JPY.",
+            "ms": "yen Jepun berbanding ringgit, purata bulanan. Disebut sebagai ringgit per satu JPY."
+          },
+          "filters": {
+            "indicator": "avg"
+          },
+          "measure": "JPY",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "jpy myr",
+            "jpy/myr",
+            "myr jpy",
+            "jpy",
+            "yen",
+            "japanese yen",
+            "yen jepun",
+            "kadar jpy",
+            "kadar pertukaran jpy",
+            "jpy exchange rate"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per JPY",
+            "ms": "RM per JPY"
+          },
+          "precision": 5,
+          "default": false
+        },
+        {
+          "id": "jpy_myr_end",
+          "datasetId": "exchangerates",
+          "label": {
+            "en": "JPY/MYR, end of period (RM per JPY)",
+            "ms": "JPY/MYR, akhir tempoh (RM per JPY)"
+          },
+          "description": {
+            "en": "Japanese yen against the ringgit, end of period. Quoted as ringgit per one JPY.",
+            "ms": "yen Jepun berbanding ringgit, akhir tempoh. Disebut sebagai ringgit per satu JPY."
+          },
+          "filters": {
+            "indicator": "end"
+          },
+          "measure": "JPY",
+          "unit": "myr_per_fx",
+          "kind": "price",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "jpy myr end",
+            "jpy/myr end",
+            "myr jpy end",
+            "jpy end",
+            "yen end",
+            "japanese yen end",
+            "yen jepun end",
+            "jpy myr end",
+            "jpy/myr end",
+            "myr jpy end",
+            "jpy end",
+            "yen end",
+            "japanese yen end",
+            "yen jepun end",
+            "jpy myr end of period",
+            "jpy/myr end of period",
+            "myr jpy end of period",
+            "jpy end of period",
+            "yen end of period",
+            "japanese yen end of period",
+            "yen jepun end of period",
+            "jpy myr akhir tempoh",
+            "jpy/myr akhir tempoh",
+            "myr jpy akhir tempoh",
+            "jpy akhir tempoh",
+            "yen akhir tempoh",
+            "japanese yen akhir tempoh",
+            "yen jepun akhir tempoh",
+            "jpy end",
+            "end jpy"
+          ],
+          "keywords": [],
+          "unitLabel": {
+            "en": "RM per JPY",
+            "ms": "RM per JPY"
+          },
+          "precision": 5,
+          "default": false
+        }
+      ],
+      "aliases": [
+        "exchange rate",
+        "exchange rates",
+        "forex",
+        "fx",
+        "kadar pertukaran",
+        "currency",
+        "mata wang",
+        "ringgit"
+      ],
+      "keywords": [
+        "usd",
+        "sgd",
+        "eur",
+        "gbp",
+        "cny",
+        "jpy",
+        "ringgit",
+        "kadar pertukaran",
+        "forex"
+      ],
+      "defaultSeriesId": "usd_myr_avg",
+      "notes": [
+        {
+          "en": "Quote direction matters: USD/MYR in this dataset means ringgit per US dollar. A request phrased as MYR/USD is clarified in the answer.",
+          "ms": "Arah sebutan penting: USD/MYR dalam set data ini bermaksud ringgit per dolar AS. Permintaan yang ditulis MYR/USD akan dijelaskan dalam jawapan."
+        },
+        {
+          "en": "Monthly averages, highs, lows and period-end values are BNM's published indicators, not TanyaEkonomi aggregations.",
+          "ms": "Purata, tertinggi, terendah dan nilai akhir tempoh bulanan ialah penunjuk terbitan BNM, bukan agregasi TanyaEkonomi."
+        }
+      ]
+    },
+    {
+      "id": "monetary_aggregates_monthly",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/monetary_aggregates_monthly",
+      "csvUrl": "https://data.bnm.gov.my/dataset/monetary_aggregates_monthly.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/monetary_aggregates_monthly.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "validated",
+      "queryable": true,
+      "title": {
+        "en": "Monetary Aggregates",
+        "ms": "Aggregat Monetari"
+      },
+      "description": {
+        "en": "Monthly M1, M2 and M3 monetary aggregates.",
+        "ms": "Aggregat monetari M1, M2 dan M3 bulanan."
+      },
+      "topic": {
+        "en": "Money and credit",
+        "ms": "Wang dan kredit"
+      },
+      "subtopic": {
+        "en": "Monetary aggregates",
+        "ms": "Aggregat monetari"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "M1, M2 and M3 are stock measures of money. M2 includes M1, and M3 includes M2, so the aggregates overlap and must not be summed. Values are reported in ringgit.",
+        "ms": "M1, M2 dan M3 ialah ukuran stok wang. M2 termasuk M1, dan M3 termasuk M2, jadi agregat ini bertindih dan tidak boleh dijumlahkan. Nilai dilaporkan dalam ringgit."
+      },
+      "variables": [
+        {
+          "name": "date",
+          "label": {
+            "en": "Month",
+            "ms": "Bulan"
+          },
+          "values": []
+        },
+        {
+          "name": "aggregate",
+          "label": {
+            "en": "Aggregate",
+            "ms": "Agregat"
+          },
+          "values": [
+            {
+              "value": "m1",
+              "label": {
+                "en": "M1",
+                "ms": "M1"
+              }
+            },
+            {
+              "value": "m2",
+              "label": {
+                "en": "M2",
+                "ms": "M2"
+              }
+            },
+            {
+              "value": "m3",
+              "label": {
+                "en": "M3",
+                "ms": "M3"
+              }
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "label": {
+            "en": "Amount (RM)",
+            "ms": "Amaun (RM)"
+          },
+          "values": []
+        }
+      ],
+      "measures": [
+        {
+          "name": "value",
+          "label": {
+            "en": "Amount",
+            "ms": "Amaun"
+          },
+          "unit": "rm"
+        }
+      ],
+      "series": [
+        {
+          "id": "m3",
+          "datasetId": "monetary_aggregates_monthly",
+          "label": {
+            "en": "M3 money supply",
+            "ms": "Penawaran wang M3"
+          },
+          "description": {
+            "en": "M3 money supply",
+            "ms": "Penawaran wang M3"
+          },
+          "filters": {
+            "aggregate": "m3"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "m3",
+            "money supply",
+            "broad money",
+            "penawaran wang",
+            "wang beredar",
+            "m3 money supply"
+          ],
+          "keywords": [],
+          "default": true
+        },
+        {
+          "id": "m2",
+          "datasetId": "monetary_aggregates_monthly",
+          "label": {
+            "en": "M2 money supply",
+            "ms": "Penawaran wang M2"
+          },
+          "description": {
+            "en": "M2 money supply",
+            "ms": "Penawaran wang M2"
+          },
+          "filters": {
+            "aggregate": "m2"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "m2",
+            "m2 money supply",
+            "penawaran wang m2"
+          ],
+          "keywords": []
+        },
+        {
+          "id": "m1",
+          "datasetId": "monetary_aggregates_monthly",
+          "label": {
+            "en": "M1 money supply",
+            "ms": "Penawaran wang M1"
+          },
+          "description": {
+            "en": "M1 money supply",
+            "ms": "Penawaran wang M1"
+          },
+          "filters": {
+            "aggregate": "m1"
+          },
+          "measure": "value",
+          "unit": "rm",
+          "kind": "stock",
+          "aggregation": "none",
+          "chart": "line",
+          "aliases": [
+            "m1",
+            "narrow money",
+            "m1 money supply",
+            "penawaran wang m1",
+            "wang sempit"
+          ],
+          "keywords": []
+        }
+      ],
+      "aliases": [
+        "money supply",
+        "monetary aggregates",
+        "penawaran wang",
+        "m1",
+        "m2",
+        "m3",
+        "wang beredar"
+      ],
+      "keywords": [
+        "money supply",
+        "m1",
+        "m2",
+        "m3",
+        "penawaran wang",
+        "wang beredar"
+      ],
+      "defaultSeriesId": "m3",
+      "notes": [
+        {
+          "en": "M1, M2 and M3 overlap. Do not sum them.",
+          "ms": "M1, M2 dan M3 bertindih. Jangan jumlahkannya."
+        }
+      ]
+    },
+    {
+      "id": "interest_rates_monthly",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/interest_rates_monthly",
+      "csvUrl": "https://data.bnm.gov.my/dataset/interest_rates_monthly.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/interest_rates_monthly.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "discovered",
+      "queryable": false,
+      "title": {
+        "en": "Interest Rates",
+        "ms": "Kadar Faedah"
+      },
+      "description": {
+        "en": "Monthly interest rates for deposits and loans by institution.",
+        "ms": "Kadar faedah bulanan untuk deposit dan pinjaman mengikut institusi."
+      },
+      "topic": {
+        "en": "Banking",
+        "ms": "Perbankan"
+      },
+      "subtopic": {
+        "en": "Interest rates",
+        "ms": "Kadar faedah"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "This dataset is catalogued from the official BNM catalogue but has not been ingested, schema-validated or mapped to queryable series. It is listed for transparency and is not used in answers.",
+        "ms": "Set data ini dikatalogkan daripada katalog rasmi BNM tetapi belum diingest, disahkan skemanya atau dipetakan kepada siri yang boleh ditanya. Ia disenaraikan untuk ketelusan dan tidak digunakan dalam jawapan."
+      },
+      "variables": [],
+      "measures": [],
+      "series": [],
+      "aliases": [
+        "interest rates",
+        "kadar faedah",
+        "deposit rates",
+        "loan rates"
+      ],
+      "keywords": [
+        "interest",
+        "deposit",
+        "loan",
+        "kadar faedah"
+      ],
+      "notes": [
+        {
+          "en": "Pending review: no local snapshot is included. Use the official BNM catalogue and terms before adding it.",
+          "ms": "Menunggu semakan: tiada snapshot setempat disertakan. Gunakan katalog dan terma rasmi BNM sebelum menambahnya."
+        }
+      ]
+    },
+    {
+      "id": "exchangerates_daily_1700",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "csvUrl": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "discovered",
+      "queryable": false,
+      "title": {
+        "en": "Daily Exchange Rates (5:00 pm)",
+        "ms": "Kadar Pertukaran Harian (5:00 petang)"
+      },
+      "description": {
+        "en": "Daily buying, selling and middle exchange rates at the 5:00 pm fixing.",
+        "ms": "Kadar pertukaran belian, jualan dan pertengahan harian pada penetapan 5:00 petang."
+      },
+      "topic": {
+        "en": "Exchange rates",
+        "ms": "Kadar pertukaran"
+      },
+      "subtopic": {
+        "en": "Daily exchange rates",
+        "ms": "Kadar pertukaran harian"
+      },
+      "frequency": "daily",
+      "methodology": {
+        "en": "This dataset is catalogued from the official BNM catalogue but has not been ingested, schema-validated or mapped to queryable series. It is listed for transparency and is not used in answers.",
+        "ms": "Set data ini dikatalogkan daripada katalog rasmi BNM tetapi belum diingest, disahkan skemanya atau dipetakan kepada siri yang boleh ditanya. Ia disenaraikan untuk ketelusan dan tidak digunakan dalam jawapan."
+      },
+      "variables": [],
+      "measures": [],
+      "series": [],
+      "aliases": [
+        "daily exchange rate",
+        "kadar pertukaran harian",
+        "daily fx"
+      ],
+      "keywords": [
+        "daily",
+        "exchange rate",
+        "kadar pertukaran"
+      ],
+      "notes": [
+        {
+          "en": "Pending review: no local snapshot is included. Use the official BNM catalogue and terms before adding it.",
+          "ms": "Menunggu semakan: tiada snapshot setempat disertakan. Gunakan katalog dan terma rasmi BNM sebelum menambahnya."
+        }
+      ]
+    },
+    {
+      "id": "federal_revenue_annual",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/federal_revenue_annual",
+      "csvUrl": "https://data.bnm.gov.my/dataset/federal_revenue_annual.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/federal_revenue_annual.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "discovered",
+      "queryable": false,
+      "title": {
+        "en": "Annual Federal Government Revenue",
+        "ms": "Hasil Kerajaan Persekutuan Tahunan"
+      },
+      "description": {
+        "en": "Annual Federal Government revenue by source.",
+        "ms": "Hasil Kerajaan Persekutuan tahunan mengikut sumber."
+      },
+      "topic": {
+        "en": "Public finance",
+        "ms": "Kewangan awam"
+      },
+      "subtopic": {
+        "en": "Federal revenue",
+        "ms": "Hasil persekutuan"
+      },
+      "frequency": "annual",
+      "methodology": {
+        "en": "This dataset is catalogued from the official BNM catalogue but has not been ingested, schema-validated or mapped to queryable series. It is listed for transparency and is not used in answers.",
+        "ms": "Set data ini dikatalogkan daripada katalog rasmi BNM tetapi belum diingest, disahkan skemanya atau dipetakan kepada siri yang boleh ditanya. Ia disenaraikan untuk ketelusan dan tidak digunakan dalam jawapan."
+      },
+      "variables": [],
+      "measures": [],
+      "series": [],
+      "aliases": [
+        "federal revenue annual",
+        "hasil persekutuan tahunan",
+        "revenue by source"
+      ],
+      "keywords": [
+        "revenue",
+        "hasil",
+        "federal"
+      ],
+      "notes": [
+        {
+          "en": "Pending review: no local snapshot is included. Use the official BNM catalogue and terms before adding it.",
+          "ms": "Menunggu semakan: tiada snapshot setempat disertakan. Gunakan katalog dan terma rasmi BNM sebelum menambahnya."
+        }
+      ]
+    },
+    {
+      "id": "payment_instruments_monthly",
+      "sourceUrl": "https://data.bnm.gov.my/",
+      "catalogueUrl": "https://data.bnm.gov.my/data-catalogue/payment_instruments_monthly",
+      "csvUrl": "https://data.bnm.gov.my/dataset/payment_instruments_monthly.csv",
+      "parquetUrl": "https://data.bnm.gov.my/dataset/payment_instruments_monthly.parquet",
+      "termsUrl": "https://data.bnm.gov.my/terms-of-use",
+      "status": "discovered",
+      "queryable": false,
+      "title": {
+        "en": "Payment Instruments",
+        "ms": "Instrumen Pembayaran"
+      },
+      "description": {
+        "en": "Monthly payment instrument statistics, including cards and e-money.",
+        "ms": "Statistik instrumen pembayaran bulanan, termasuk kad dan wang elektronik."
+      },
+      "topic": {
+        "en": "Payments",
+        "ms": "Pembayaran"
+      },
+      "subtopic": {
+        "en": "Payment instruments",
+        "ms": "Instrumen pembayaran"
+      },
+      "frequency": "monthly",
+      "methodology": {
+        "en": "This dataset is catalogued from the official BNM catalogue but has not been ingested, schema-validated or mapped to queryable series. It is listed for transparency and is not used in answers.",
+        "ms": "Set data ini dikatalogkan daripada katalog rasmi BNM tetapi belum diingest, disahkan skemanya atau dipetakan kepada siri yang boleh ditanya. Ia disenaraikan untuk ketelusan dan tidak digunakan dalam jawapan."
+      },
+      "variables": [],
+      "measures": [],
+      "series": [],
+      "aliases": [
+        "payment instruments",
+        "instrumen pembayaran",
+        "e-money",
+        "wang elektronik"
+      ],
+      "keywords": [
+        "payment",
+        "instruments",
+        "card",
+        "e-money"
+      ],
+      "notes": [
+        {
+          "en": "Pending review: no local snapshot is included. Use the official BNM catalogue and terms before adding it.",
+          "ms": "Menunggu semakan: tiada snapshot setempat disertakan. Gunakan katalog dan terma rasmi BNM sebelum menambahnya."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "opr",
+      "term": {
+        "en": "Overnight Policy Rate (OPR)",
+        "ms": "Kadar Dasar Semalaman (OPR)"
+      },
+      "definition": {
+        "en": "The OPR is the policy interest rate decided by Bank Negara Malaysia's Monetary Policy Committee to signal the stance of monetary policy. It is an overnight rate for interbank lending and is not a retail loan or deposit rate.",
+        "ms": "OPR ialah kadar faedah dasar yang diputuskan oleh Jawatankuasa Dasar Monetari Bank Negara Malaysia untuk menandakan pendirian dasar monetari. Ia kadar semalaman untuk pinjaman antara bank dan bukan kadar pinjaman atau deposit runcit."
+      },
+      "aliases": [
+        "opr",
+        "overnight policy rate",
+        "kadar dasar semalaman",
+        "policy rate"
+      ],
+      "datasetId": "opr_decisions",
+      "seriesId": "opr",
+      "related": [
+        "mpc",
+        "corridor",
+        "basis_point"
+      ]
+    },
+    {
+      "id": "mpc",
+      "term": {
+        "en": "Monetary Policy Committee (MPC)",
+        "ms": "Jawatankuasa Dasar Monetari (MPC)"
+      },
+      "definition": {
+        "en": "The MPC is the committee of Bank Negara Malaysia responsible for formulating monetary policy and the policies for the conduct of monetary policy operations. It announces OPR decisions on a published schedule.",
+        "ms": "MPC ialah jawatankuasa Bank Negara Malaysia yang bertanggungjawab merumuskan dasar monetari dan dasar bagi pelaksanaan operasi dasar monetari. Ia mengumumkan keputusan OPR mengikut jadual yang diterbitkan."
+      },
+      "aliases": [
+        "mpc",
+        "monetary policy committee",
+        "jawatankuasa dasar monetari"
+      ],
+      "datasetId": "opr_decisions",
+      "related": [
+        "opr"
+      ]
+    },
+    {
+      "id": "srr",
+      "term": {
+        "en": "Statutory Reserve Requirement (SRR)",
+        "ms": "Nisbah Rizab Berkanun (SRR)"
+      },
+      "definition": {
+        "en": "The SRR is the minimum proportion of eligible liabilities that banking institutions must hold as reserves with Bank Negara Malaysia. A change in the SRR affects the amount of liquidity banks can lend; it is a separate instrument from the OPR.",
+        "ms": "SRR ialah bahagian minimum liabiliti layak yang mesti dipegang oleh institusi perbankan sebagai rizab dengan Bank Negara Malaysia. Perubahan SRR mempengaruhi jumlah mudah tunai yang boleh dipinjamkan oleh bank; ia instrumen berasingan daripada OPR."
+      },
+      "aliases": [
+        "srr",
+        "statutory reserve requirement",
+        "nisbah rizab berkanun",
+        "reserve requirement"
+      ],
+      "datasetId": "srr_decisions",
+      "seriesId": "srr_commercial_banks",
+      "related": [
+        "opr",
+        "liquidity_ratio"
+      ]
+    },
+    {
+      "id": "basis_point",
+      "term": {
+        "en": "Basis point (bps)",
+        "ms": "Mata asas (bps)"
+      },
+      "definition": {
+        "en": "One basis point is one hundredth of a percentage point (0.01 percentage point). A 25 basis point increase takes a 3.00% rate to 3.25%.",
+        "ms": "Satu mata asas ialah satu perseratus mata peratus (0.01 mata peratus). Kenaikan 25 mata asas membawa kadar 3.00% kepada 3.25%."
+      },
+      "aliases": [
+        "basis point",
+        "basis points",
+        "bps",
+        "mata asas"
+      ],
+      "related": [
+        "percentage_point",
+        "opr"
+      ]
+    },
+    {
+      "id": "percentage_point",
+      "term": {
+        "en": "Percentage point vs percent",
+        "ms": "Mata peratus vs peratus"
+      },
+      "definition": {
+        "en": "A change in a rate is usually expressed in percentage points: moving from 3.00% to 2.75% is a fall of 0.25 percentage points. A percent change compares a value with its previous value (for example, RM110 from RM100 is a 10% increase). TanyaEkonomi labels the two separately.",
+        "ms": "Perubahan kadar biasanya dinyatakan dalam mata peratus: bergerak dari 3.00% ke 2.75% ialah penurunan 0.25 mata peratus. Perubahan peratus membandingkan nilai dengan nilai sebelumnya (contohnya, RM110 daripada RM100 ialah kenaikan 10%). TanyaEkonomi melabelkan kedua-duanya secara berasingan."
+      },
+      "aliases": [
+        "percentage point",
+        "percentage points",
+        "percent change",
+        "mata peratus",
+        "perubahan peratus"
+      ]
+    },
+    {
+      "id": "exchange_rate_quote",
+      "term": {
+        "en": "Exchange rate quote direction",
+        "ms": "Arah sebutan kadar pertukaran"
+      },
+      "definition": {
+        "en": "A quote such as USD/MYR normally means the amount of ringgit per one US dollar. Writing MYR/USD can mean the inverse. TanyaEkonomi reports exchange rates as ringgit per one unit of foreign currency and states the direction explicitly.",
+        "ms": "Sebutan seperti USD/MYR biasanya bermaksud jumlah ringgit per satu dolar AS. Penulisan MYR/USD boleh bermaksud songsangan. TanyaEkonomi melaporkan kadar pertukaran sebagai ringgit per satu unit mata wang asing dan menyatakan arahnya secara jelas."
+      },
+      "aliases": [
+        "exchange rate",
+        "quote direction",
+        "usd/myr",
+        "myr/usd",
+        "kadar pertukaran"
+      ],
+      "datasetId": "exchangerates",
+      "seriesId": "usd_myr_avg"
+    },
+    {
+      "id": "money_supply",
+      "term": {
+        "en": "Money supply (M1, M2, M3)",
+        "ms": "Penawaran wang (M1, M2, M3)"
+      },
+      "definition": {
+        "en": "M1 is narrow money, M2 is a broader measure that includes M1, and M3 is broader still and includes M2. The aggregates overlap, so their values should not be added together.",
+        "ms": "M1 ialah wang sempit, M2 ialah ukuran lebih luas yang termasuk M1, dan M3 lebih luas lagi dan termasuk M2. Agregat ini bertindih, jadi nilainya tidak boleh dijumlahkan."
+      },
+      "aliases": [
+        "money supply",
+        "m1",
+        "m2",
+        "m3",
+        "penawaran wang",
+        "wang beredar"
+      ],
+      "datasetId": "monetary_aggregates_monthly",
+      "seriesId": "m3"
+    },
+    {
+      "id": "international_reserves",
+      "term": {
+        "en": "International reserves",
+        "ms": "Rizab antarabangsa"
+      },
+      "definition": {
+        "en": "International reserves are external assets available to the monetary authority. They are stock levels, not annual flows, and net and gross concepts differ because liabilities are deducted in the net measure.",
+        "ms": "Rizab antarabangsa ialah aset luaran yang tersedia kepada pihak berkuasa monetari. Ia tahap stok, bukan aliran tahunan, dan konsep bersih serta kasar berbeza kerana liabiliti ditolak dalam ukuran bersih."
+      },
+      "aliases": [
+        "international reserves",
+        "reserves",
+        "rizab",
+        "rizab antarabangsa"
+      ],
+      "datasetId": "external_reserves_monthly",
+      "seriesId": "net_international_reserves"
+    },
+    {
+      "id": "fiscal_deficit",
+      "term": {
+        "en": "Fiscal deficit",
+        "ms": "Defisit fiskal"
+      },
+      "definition": {
+        "en": "A fiscal deficit occurs when federal government expenditure exceeds revenue in a period. The overall balance is a surplus if positive and a deficit if negative. It is a flow for the year, not a debt stock.",
+        "ms": "Defisit fiskal berlaku apabila perbelanjaan kerajaan persekutuan melebihi hasil dalam sesuatu tempoh. Imbangan keseluruhan ialah lebihan jika positif dan defisit jika negatif. Ia aliran bagi tahun tersebut, bukan stok hutang."
+      },
+      "aliases": [
+        "fiscal deficit",
+        "deficit",
+        "surplus",
+        "overall balance",
+        "defisit fiskal",
+        "defisit"
+      ],
+      "datasetId": "federal_finance_annual",
+      "seriesId": "federal_balance"
+    },
+    {
+      "id": "kijang_emas",
+      "term": {
+        "en": "Kijang Emas",
+        "ms": "Kijang Emas"
+      },
+      "definition": {
+        "en": "Kijang Emas is Bank Negara Malaysia's gold bullion coin. Prices are quoted in ringgit for each coin weight; fractional coins are not simply the one-ounce price divided by weight.",
+        "ms": "Kijang Emas ialah syiling emas jongkong Bank Negara Malaysia. Harga disebut dalam ringgit bagi setiap berat syiling; syiling pecahan bukan sekadar harga satu auns dibahagikan dengan berat."
+      },
+      "aliases": [
+        "kijang emas",
+        "gold",
+        "emas",
+        "gold coin",
+        "syiling emas"
+      ],
+      "datasetId": "kijang_emas_monthly",
+      "seriesId": "kijang_emas_one_oz_selling"
+    },
+    {
+      "id": "corridor",
+      "term": {
+        "en": "Interest rate corridor",
+        "ms": "Koridor kadar faedah"
+      },
+      "definition": {
+        "en": "The interest rate corridor is the range between the ceiling and floor rates around the OPR, within which the overnight interbank rate fluctuates. The ceiling and floor are set 25 basis points above and below the OPR.",
+        "ms": "Koridor kadar faedah ialah julat antara kadar siling dan lantai di sekitar OPR, di mana kadar antara bank semalaman berubah-ubah. Siling dan lantai ditetapkan 25 mata asas di atas dan di bawah OPR."
+      },
+      "aliases": [
+        "corridor",
+        "interest rate corridor",
+        "koridor",
+        "koridor kadar faedah",
+        "ceiling",
+        "floor"
+      ],
+      "datasetId": "opr_decisions",
+      "seriesId": "opr_corridor_ceiling",
+      "related": [
+        "opr"
+      ]
+    },
+    {
+      "id": "digital_payments",
+      "term": {
+        "en": "Digital payments",
+        "ms": "Pembayaran digital"
+      },
+      "definition": {
+        "en": "Digital payments are transactions made through electronic channels such as internet banking, mobile banking and cards. Channel statistics can overlap, so TanyaEkonomi reports individual validated channels rather than silently adding them.",
+        "ms": "Pembayaran digital ialah transaksi melalui saluran elektronik seperti perbankan internet, perbankan mudah alih dan kad. Statistik saluran boleh bertindih, jadi TanyaEkonomi melaporkan saluran individu yang telah disahkan dan tidak menjumlahkannya secara senyap."
+      },
+      "aliases": [
+        "digital payments",
+        "digital payment",
+        "pembayaran digital",
+        "online banking",
+        "mobile banking"
+      ],
+      "datasetId": "payment_channels_monthly",
+      "seriesId": "mobile_banking_volume"
+    },
+    {
+      "id": "liquidity_ratio",
+      "term": {
+        "en": "Liquidity ratio",
+        "ms": "Nisbah mudah tunai"
+      },
+      "definition": {
+        "en": "A liquidity ratio measures a banking institution's liquid assets relative to its eligible liabilities. The SRR dataset records liquidity ratio decisions alongside SRR decisions; the two ratios are not interchangeable.",
+        "ms": "Nisbah mudah tunai mengukur aset mudah tunai institusi perbankan berbanding liabiliti layaknya. Set data SRR merekodkan keputusan nisbah mudah tunai bersama keputusan SRR; kedua-dua nisbah ini tidak boleh saling menggantikan."
+      },
+      "aliases": [
+        "liquidity ratio",
+        "nisbah mudah tunai",
+        "liquidity"
+      ],
+      "datasetId": "srr_decisions",
+      "seriesId": "srr_commercial_banks",
+      "related": [
+        "srr"
+      ]
+    }
+  ],
+  "units": {
+    "percent": {
+      "id": "percent",
+      "label": {
+        "en": "% per annum",
+        "ms": "% setahun"
+      },
+      "precision": 2,
+      "format": "rate",
+      "suffix": {
+        "en": "%",
+        "ms": "%"
+      }
+    },
+    "percentage_point": {
+      "id": "percentage_point",
+      "label": {
+        "en": "percentage points",
+        "ms": "mata peratus"
+      },
+      "precision": 2,
+      "format": "percentage_point",
+      "suffix": {
+        "en": " pp",
+        "ms": " mp"
+      }
+    },
+    "rm": {
+      "id": "rm",
+      "label": {
+        "en": "ringgit (RM)",
+        "ms": "ringgit (RM)"
+      },
+      "precision": 2,
+      "format": "currency"
+    },
+    "myr_per_fx": {
+      "id": "myr_per_fx",
+      "label": {
+        "en": "RM per unit of foreign currency",
+        "ms": "RM per unit mata wang asing"
+      },
+      "precision": 4,
+      "format": "fx"
+    },
+    "myr_per_ounce": {
+      "id": "myr_per_ounce",
+      "label": {
+        "en": "RM per ounce",
+        "ms": "RM per auns"
+      },
+      "precision": 0,
+      "format": "currency"
+    },
+    "transactions": {
+      "id": "transactions",
+      "label": {
+        "en": "transactions",
+        "ms": "transaksi"
+      },
+      "precision": 0,
+      "format": "number"
+    },
+    "index": {
+      "id": "index",
+      "label": {
+        "en": "index (first common period = 100)",
+        "ms": "indeks (tempoh sepunya pertama = 100)"
+      },
+      "precision": 1,
+      "format": "index"
+    }
+  }
+}

@@ -30,8 +30,28 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (examples are safe to commit; real files are not)
 .env*
+!.env.example
+!backend/.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/.venv/
+
+# local data caches and temporary files
+data/cache/
+data/tmp/
+*.tmp
+
+# browser test artifacts
+/.playwright-mcp/
+/test-results/
+/playwright-report/
+/*.png
 
 # vercel
 .vercel

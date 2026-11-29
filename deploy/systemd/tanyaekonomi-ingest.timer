@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily TanyaEkonomi ingestion (Malaysia time)
+Requires=tanyaekonomi-ingest.service
+
+[Timer]
+OnCalendar=*-*-* 06:15:00 Asia/Kuala_Lumpur
+Persistent=true
+RandomizedDelaySec=600
+Unit=tanyaekonomi-ingest.service
+
+[Install]
+WantedBy=timers.target
